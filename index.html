@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cell Communication Project: Caffeine & Adenosine Signaling</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="infographic">
+        <!-- Header -->
+        <div class="header">
+            <h1>Cell Communication Project</h1>
+            <h2>What Happens When Pathways are Disrupted?</h2>
+            <h3>Caffeine's Effect on Adenosine Signaling</h3>
+            <div class="student-info">
+                <strong>Justin Nguyen</strong> • Period 3 • January 20, 2026
+            </div>
+        </div>
+
+        <!-- Part 1: Signaling Pathway Model -->
+        <div class="section">
+            <div class="section-title">PART 1 — Signaling Pathway Model</div>
+            <div class="pathway-container">
+                <div class="pathway-diagram">
+                    <!-- Row 1: Adenosine -->
+                    <div class="pathway-step" style="grid-area: 1 / 2 / 2 / 3;">
+                        <div class="component ligand">
+                            <div class="component-shape circle">A</div>
+                            <div class="component-label">Adenosine<br><small>(Ligand)</small></div>
+                        </div>
+                    </div>
+
+                    <!-- Arrow down -->
+                    <div class="arrow down" style="grid-area: 2 / 2 / 3 / 3;">↓</div>
+
+                    <!-- Row 2: Receptor -->
+                    <div class="pathway-step" style="grid-area: 3 / 2 / 4 / 3;">
+                        <div class="component receptor">
+                            <div class="component-shape rectangle">A1 Receptor</div>
+                            <div class="component-label">Receptor<br><small>(Cell Membrane)</small></div>
+                        </div>
+                    </div>
+
+                    <!-- Arrow right -->
+                    <div class="arrow right" style="grid-area: 3 / 3 / 4 / 4;">→</div>
+
+                    <!-- Row 2: G Protein -->
+                    <div class="pathway-step" style="grid-area: 3 / 4 / 4 / 5;">
+                        <div class="component gprotein">
+                            <div class="component-shape circle">G</div>
+                            <div class="component-label">G Protein<br><small>(Signal Relay)</small></div>
+                        </div>
+                    </div>
+
+                    <!-- Arrow down -->
+                    <div class="arrow down" style="grid-area: 4 / 4 / 5 / 5;">↓</div>
+
+                    <!-- Row 3: Enzyme (Disrupted) -->
+                    <div class="pathway-step disrupted" style="grid-area: 5 / 4 / 6 / 5;">
+                        <div class="disruption-label">❌ DISRUPTED BY CAFFEINE</div>
+                        <div class="component enzyme">
+                            <div class="component-shape rectangle">Adenylyl<br>Cyclase</div>
+                            <div class="component-label">Enzyme<br><small>(Signal Relay)</small></div>
+                        </div>
+                    </div>
+
+                    <!-- Arrow left (blocked) -->
+                    <div class="arrow left blocked" style="grid-area: 5 / 3 / 6 / 4;">⤫</div>
+
+                    <!-- Row 3: cAMP -->
+                    <div class="pathway-step" style="grid-area: 5 / 2 / 6 / 3;">
+                        <div class="component messenger">
+                            <div class="component-shape circle">cAMP</div>
+                            <div class="component-label">Second Messenger<br><small>(Signal Relay)</small></div>
+                        </div>
+                    </div>
+
+                    <!-- Arrow down -->
+                    <div class="arrow down" style="grid-area: 6 / 2 / 7 / 3;">↓</div>
+
+                    <!-- Row 4: Response -->
+                    <div class="pathway-step" style="grid-area: 7 / 2 / 8 / 3;">
+                        <div class="component response">
+                            <div class="component-shape rectangle">Sleep<br>Response</div>
+                            <div class="component-label">Cellular Response<br><small>(Target Protein)</small></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Part 2: Normal Cell Communication -->
+        <div class="section">
+            <div class="section-title">PART 2 — Normal Cell Communication</div>
+            <div class="content-grid">
+                <div class="content-card">
+                    <h4>🧪 Signaling Molecule (Ligand)</h4>
+                    <p>The main signaling molecule caffeine is interfering with is called <strong>adenosine that comes
+                            from neurons in the brain</strong>. By binding to the adenosine receptors, caffeine
+                        amplifies alertness as a cellular response. <strong>Build up of adenosine serves as the body's
+                            "sleep pressure" signal.</strong></p>
+                </div>
+                <div class="content-card">
+                    <h4>😴 Normal Cellular Response</h4>
+                    <p><strong>The normal response when adenosine binds to adenosine receptors is the activation of G
+                            proteins that decrease adenyl cyclase activity reducing cAMP levels in the cell.</strong>
+                        The normal response promotes sleep.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Part 3: Disrupted Cell Communication -->
+        <div class="section">
+            <div class="section-title">PART 3 — Disrupted Cell Communication</div>
+
+            <div class="content-card disruption">
+                <h4>⚠️ Which step is disrupted?</h4>
+                <p><strong>The receptors and the cAMP pathway are blocked.</strong> This blocks adenosine from binding
+                    and blocks the inhibitory signaling cascade that would typically promote sleep.</p>
+            </div>
+
+            <div class="content-card disruption">
+                <h4>🚫 What process can no longer occur?</h4>
+                <p><strong>G proteins can no longer occur normally.</strong> With caffeine blocking the receptors,
+                    adenosine cannot bind and activate the inhibitory G proteins that would normally decrease adenylyl
+                    cyclase activity.</p>
+            </div>
+
+            <div class="content-card disruption">
+                <h4>🧠 How does this explain symptoms/effects?</h4>
+                <p><strong>The blocked adenosine signaling prevents the natural accumulation of sleep pressure,
+                        resulting in increased alertness, reduced fatigue, and difficulty falling asleep.</strong> These
+                    effects can last 3-6 hours as caffeine gradually leaves the system, explaining why consuming
+                    caffeine late in the day can interfere with nighttime sleep patterns.</p>
+            </div>
+        </div>
+
+        <!-- Part 4: Deeper Analysis -->
+        <div class="section">
+            <div class="section-title">PART 4 — Deeper Analysis: Receptor Type</div>
+            <div class="analysis-card">
+                <h4>🔬 A1 Adenosine Receptor (GPCR) Analysis</h4>
+                <p><strong>The A1 adenosine receptor is a G-protein coupled receptor (GPCR) that spans the cell membrane
+                        seven times and couples to inhibitory G proteins.</strong> This receptor type is crucial for
+                    understanding caffeine's mechanism because GPCRs undergo conformational changes when activated by
+                    their natural ligand, which caffeine prevents by occupying the binding site without causing
+                    activation. <strong>The competitive antagonism occurs because both adenosine and caffeine have
+                        similar molecular structures that allow them to bind to the same receptor site, but only
+                        adenosine can trigger the conformational change needed for G protein activation.</strong> This
+                    explains why caffeine's effects are dose-dependent and can be overcome by higher concentrations of
+                    adenosine, demonstrating classic competitive inhibition.</p>
+            </div>
+        </div>
+
+        <!-- Sources -->
+        <div class="sources-section">
+            <h3>Sources & Works Cited</h3>
+            <div class="sources-grid">
+                <div class="source-item">
+                    <strong>National Institute of Health (NIH).</strong><br>
+                    "Caffeine and Adenosine Receptors in Sleep Regulation."<br>
+                    <em>National Center for Biotechnology Information</em><br>
+                    <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3621648/" target="_blank">
+                        https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3621648/
+                    </a>
+                </div>
+                <div class="source-item">
+                    <strong>Khan Academy.</strong><br>
+                    "Cell Signaling Pathways."<br>
+                    <em>Khan Academy Biology</em><br>
+                    <a href="https://www.khanacademy.org/science/biology/cell-signaling" target="_blank">
+                        https://www.khanacademy.org/science/biology/cell-signaling
+                    </a>
+                </div>
+                <div class="source-item">
+                    <strong>Mayo Clinic.</strong><br>
+                    "Caffeine: How much is too much?"<br>
+                    <em>Mayo Clinic Health Information</em><br>
+                    <a href="https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20045678"
+                        target="_blank">
+                        https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20045678
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="print-button">
+        <button onclick="window.print()">🖨️ Print Infographic</button>
+    </div>
+</body>
+
+</html>
